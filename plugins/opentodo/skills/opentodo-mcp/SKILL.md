@@ -45,6 +45,7 @@ For context you may also read the resources `opentodo://views/today`, `opentodo:
    - `deadline`: the day it must be finished by, separate from `due`.
    - `start`: the day it should show up; `start: "someday"` parks it in Someday (the due date stays).
    - `evening: true`: This Evening of its day.
+   - Set `parent_id` to a task ID in the same project to make a subtask. For an existing task, use `update_tasks` to change the parent or pass `parent_id: null` to move it back to the top level.
    - `blocked_by`: ids of tasks it waits for.
    - `location`, `estimate_minutes`, `labels`, `priority` (1 is highest, 4 the default).
    - `assignee`: who does it in a shared project, a member's name, email or account id, or `me`; `null` unassigns. Someone outside the project is refused.
